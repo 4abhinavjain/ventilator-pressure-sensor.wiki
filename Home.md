@@ -1,3 +1,5 @@
+![Design Concept](https://github.com/4abhinavjain/ventilator-pressure-sensor/blob/master/design/design_concept-highlevel.png)
+
 # Pressure sensor for COVID-19 ventilators
 This repository contains all the necessary files for making an extremely low-cost pressure sensor design for ventilators. The sensor module is based on Bosch's BM280 pressure sensor. This sensor is commonly used in our smartphones and should be readily available within a market. Information for other sensors will be added soon.
 
