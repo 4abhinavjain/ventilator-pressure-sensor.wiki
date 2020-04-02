@@ -1,5 +1,18 @@
-# Introduction
+# Pressure sensor for COVID-19 ventilators
+This wiki and the repository contains all the necessary files for making an extremely low-cost pressure sensor for a custom ventilator design. The sensor module is based on Bosch's [BMP280](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/pressure-sensors-bmp280-1.html) pressure sensor, however, the design can be easily adapted for similar barometric pressure sensors.
 
+Disclaimer: The concept and the design files made available in this repository are not verified and validated for both safety and performance. The author(s) 
+
+## Motivation
+It is evident that the only option we have to reduce COVID-19 mortality is to have as manybuild as many ventilators as possible. 
+
+This sensor is commonly used in our smartphones and should be readily available within a market. Information for other sensors will be added soon.
+
+Introduction
+
+Why this 
+
+![Distress call for the pressure sensors](https://github.com/4abhinavjain/ventilator-pressure-sensor/blob/master/misc/distress_call_for_pressure_sensor.png)
 ## Design Concept
 ![Design Concept](https://github.com/4abhinavjain/ventilator-pressure-sensor/blob/master/design/Design_concept.png)
 
