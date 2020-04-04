@@ -38,15 +38,20 @@ Consolidated source list 1: https://octopart.com/bmp280-bosch+tools-26451306#Pri
 Consolidated source list 2: https://octopart.com/bmp280-bosch+sensortec-51879412?r=sp#
 
 ### Development Resources
+[Arduino CC - BMP280](https://create.arduino.cc/projecthub/SurtrTech/bmp280-measure-temperature-pressure-and-altitude-e1c857)  
+[Adruinolearning - BMP280](http://arduinolearning.com/code/arduino-uno-bmp280-sensor-example.php)  
+[Instructables](https://www.instructables.com/id/How-to-Use-the-Adafruit-BMP280-Sensor-Arduino-Tuto/)
 
-Bosch Sensortec BMP280 sensor driver: https://github.com/BoschSensortec/BMP280_driver  
-Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor: https://www.adafruit.com/product/2651  
-Grove-Barometer Sensor (SKU 101020192): https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html _part of Grove kit_  
+[Bosch Sensortec BMP280 sensor driver](https://github.com/BoschSensortec/BMP280_driver)  
+[**Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor**](https://www.adafruit.com/product/2651)  
+[Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit_  
 
-Aliexpress: https://www.aliexpress.com/w/wholesale-bmp280.html
-Amazon US: https://www.amazon.com/s?k=bmp280&ref=nb_sb_noss_2
-Amazon DE:https://www.amazon.de/s?k=bmp280&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss
+Buy:
+[Aliexpress](https://www.aliexpress.com/w/wholesale-bmp280.html)  
+[Amazon US](https://www.amazon.com/s?k=bmp280&ref=nb_sb_noss_2)  
+[Amazon DE](https://www.amazon.de/s?k=bmp280&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss)
+[Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/product/2651)  
+[Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit_  
 
-
-
+-end-
 
