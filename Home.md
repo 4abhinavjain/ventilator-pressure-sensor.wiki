@@ -1,8 +1,6 @@
 # Pressure sensor for COVID-19 ventilators
 This wiki and the repository contains all the necessary files for making an extremely low-cost pressure sensor for a custom ventilator design. The sensor module is based on Bosch's [BMP280](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/pressure-sensors-bmp280-1.html) pressure sensor, however, the design can be easily adapted for similar barometric pressure sensors.
 
-_**Disclaimer:** The concept and the design files made available in this repository are not verified and validated for both safety and performance. The author(s) have taken the utmost care to be as accurate as possible. However, using this information binds the author(s) in any sort of agreement or liability._
-
 ## Motivation
 It is evident that the only option we have to reduce COVID-19 mortality is to have to build as many ventilators as possible. [Ventilator companies](https://www.ft.com/content/2f2845b3-a1ed-44cb-90af-e04d8d712403) have already highlighted there won't be enough ventilators for us. Therefore, the only bet is to hack and built a safe and effective ventilator that can be built locally and cheaply in a short amount of time.
 
@@ -38,20 +36,22 @@ Consolidated source list 1: https://octopart.com/bmp280-bosch+tools-26451306#Pri
 Consolidated source list 2: https://octopart.com/bmp280-bosch+sensortec-51879412?r=sp#
 
 ### Development Resources
-[Arduino CC - BMP280](https://create.arduino.cc/projecthub/SurtrTech/bmp280-measure-temperature-pressure-and-altitude-e1c857)  
-[Adruinolearning - BMP280](http://arduinolearning.com/code/arduino-uno-bmp280-sensor-example.php)  
-[Instructables](https://www.instructables.com/id/How-to-Use-the-Adafruit-BMP280-Sensor-Arduino-Tuto/)
+1. [Arduino CC - BMP280](https://create.arduino.cc/projecthub/SurtrTech/bmp280-measure-temperature-pressure-and-altitude-e1c857)  
+2. [Adruinolearning - BMP280](http://arduinolearning.com/code/arduino-uno-bmp280-sensor-example.php)  
+3. [Instructables](https://www.instructables.com/id/How-to-Use-the-Adafruit-BMP280-Sensor-Arduino-Tuto/)
 
-[Bosch Sensortec BMP280 sensor driver](https://github.com/BoschSensortec/BMP280_driver)  
-[**Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor**](https://www.adafruit.com/product/2651)  
-[Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit_  
+4. [Bosch Sensortec BMP280 sensor driver](https://github.com/BoschSensortec/BMP280_driver)  
+5. [**Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor**](https://www.adafruit.com/product/2651)  
+6. [Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit_  
 
-Buy:
-[Aliexpress](https://www.aliexpress.com/w/wholesale-bmp280.html)  
-[Amazon US](https://www.amazon.com/s?k=bmp280&ref=nb_sb_noss_2)  
-[Amazon DE](https://www.amazon.de/s?k=bmp280&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss)
-[Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/product/2651)  
-[Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit_  
+Buy:  
+1. [Aliexpress](https://www.aliexpress.com/w/wholesale-bmp280.html)  
+2. [Amazon US](https://www.amazon.com/s?k=bmp280&ref=nb_sb_noss_2)  
+3. [Amazon DE](https://www.amazon.de/s?k=bmp280&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss)  
+4. [Adafruit BMP280 I2C or SPI Barometric Pressure & Altitude Sensor](https://www.adafruit.com/product/2651)  
+5. [Grove-Barometer Sensor _(SKU 101020192)_](https://www.seeedstudio.com/Grove-Barometer-Sensor-BMP280.html) _part of Grove kit as well_  
+
+_**Disclaimer:** The concept and the design files made available in this repository are not verified and validated for both safety and performance. The author(s) have taken the utmost care to be as accurate as possible. However, using this information binds the author(s) in any sort of agreement or liability._  
 
 -end-
 
